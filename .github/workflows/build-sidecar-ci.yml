@@ -1,6 +1,6 @@
-name: build-codex-transportd-01773
+name: build-codex-transportd-01774
 
-# Disposable build workflow for the 0.177.3 sidecar release.
+# Disposable build workflow for the 0.177.4 sidecar release.
 # It runs the checked-in release build entrypoint on a native linux/amd64 runner.
 on:
   workflow_dispatch:
@@ -8,7 +8,7 @@ on:
     branches: [main]
 
 concurrency:
-  group: build-sidecar-01773
+  group: build-sidecar-01774
   cancel-in-progress: false
 
 jobs:
@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
-      RELEASE_ID: ctd-rust-v0.177.3-r1
+      RELEASE_ID: ctd-rust-v0.177.4-r1
       BUILD_PROFILE: release
       PLATFORM: linux/amd64
       CTD_RELEASE_RECEIPT_PATH: /tmp/ctd-release-receipt.txt
